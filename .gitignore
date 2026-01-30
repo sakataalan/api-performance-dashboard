@@ -137,3 +137,13 @@ dist
 # Vite logs files
 vite.config.js.timestamp-*
 vite.config.ts.timestamp-*
+
+# Python files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Python test 
+.pytest_cache/
+.nosepyarea/
+.coverage
