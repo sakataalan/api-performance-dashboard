@@ -1,0 +1,17 @@
+{
+  "Records": [
+    {
+      "messageId": "ed73a9b9-ea92-4102-bd5c-bb4011e96150",
+      "body": {
+        "type": "PERFORMANCE_LOG",
+        "path": "/api/v1/dummy-api",
+        "method": "GET",
+        "statusCode": 200,
+        "timestamp": "2026-01-30T17:30:58.415Z", 
+        "duration": "2ms"
+      }
+    }
+  ]
+}
+
+
